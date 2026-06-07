@@ -1,0 +1,220 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#D9F0F7;
+    font-family:'Segoe UI',sans-serif;
+    color:#2C3E50;
+}
+
+/* CONTENEDOR GENERAL */
+
+.contenedor-principal{
+    max-width:1400px;
+    margin:40px auto;
+    padding:0 20px;
+}
+
+/* ==========================
+   BARRA AGREGAR MASCOTA
+   ========================== */
+
+.barra-agregar{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    margin:40px auto;
+    width:100%;
+    max-width:1400px; /* 🔥 mismo ancho que el panel */
+    border-top:5px solid #d4af6a;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.barra-agregar h3{
+    color:#d4af6a;
+    margin-bottom:25px;
+    font-size:28px;
+    font-family:Georgia,serif;
+}
+
+/* FORMULARIO EN UNA SOLA LÍNEA */
+
+.formulario-horizontal{
+    display:flex;
+    align-items:flex-end;
+    gap:12px;
+    flex-wrap:nowrap;
+}
+
+/* CAMPOS */
+
+.formulario-horizontal input,
+.formulario-horizontal select{
+    flex:1;
+    min-width:120px;
+    padding:12px;
+    border:1px solid #D8E2E7;
+    border-radius:10px;
+    background:white;
+    color:#2C3E50;
+}
+
+/* FOCUS */
+
+.formulario-horizontal input:focus,
+.formulario-horizontal select:focus{
+    outline:none;
+    border-color:#d4af6a;
+    box-shadow:0 0 5px rgba(212,175,106,.4);
+}
+
+/* LABELS */
+
+.label-fecha,
+.label-file{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    font-weight:600;
+    min-width:120px;
+}
+
+/* BOTÓN */
+
+.formulario-horizontal button{
+    padding:14px 25px;
+    border:none;
+    border-radius:10px;
+    background:#d4af6a;
+    color:#07111c;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+    white-space:nowrap;
+}
+
+.formulario-horizontal button:hover{
+    background:#e3be77;
+    transform:translateY(-2px);
+}
+
+/* ==========================
+   PANEL DE MASCOTAS
+   ========================== */
+
+.trabajos{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    width:100%;
+    max-width:1400px; /* 🔥 mismo ancho que la barra */
+    margin:40px auto;
+}
+
+.titulo{
+    color:#d4af6a;
+    margin-bottom:25px;
+    font-size:30px;
+    font-family:Georgia,serif;
+}
+
+/* GRID */
+
+.contenedor-trabajos{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(320px,1fr));
+    gap:25px;
+}
+
+/* TARJETA */
+
+.trabajo{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    border:1px solid #D8E2E7;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.trabajo:hover{
+    transform:translateY(-5px);
+}
+
+/* IMAGEN */
+
+.trabajo .thumb{
+    width:100%;
+    height:240px;
+    overflow:hidden;
+}
+
+.trabajo .thumb img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* INFO */
+
+.trabajo .descripcion{
+    padding:20px;
+}
+
+.trabajo .nombre{
+    color:#d4af6a !important;
+    font-size:22px !important;
+    font-weight:bold !important;
+    margin-bottom:12px !important;
+}
+
+.trabajo .categoria{
+    color:#2C3E50 !important;
+    line-height:1.8 !important;
+}
+
+/* ERROR */
+
+.error{
+    text-align:center;
+    margin:20px;
+    color:#C0392B;
+    font-weight:bold;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+    .formulario-horizontal{
+        flex-wrap:wrap;
+    }
+}
+
+@media(max-width:768px){
+    .contenedor-trabajos{
+        grid-template-columns:1fr;
+    }
+}
+
+
+.btn-eliminar{
+    margin-top:10px;
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    background:#C0392B;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+    }
+
+.btn-eliminar:hover{
+    background:#e74c3c;
+    transform:translateY(-2px);
+}

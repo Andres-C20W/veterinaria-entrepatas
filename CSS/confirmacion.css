@@ -1,0 +1,163 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:30px;
+
+    background:#D9F0F7;
+
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* TARJETA */
+
+.card-success{
+
+    width:100%;
+    max-width:700px;
+
+    background:white;
+
+    border-radius:24px;
+
+    padding:60px 40px;
+
+    text-align:center;
+
+    border:1px solid rgba(212,175,106,.25);
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,.08);
+}
+
+/* ICONO */
+
+.icon-success{
+
+    width:120px;
+    height:120px;
+
+    margin:0 auto 30px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:60px;
+    font-weight:bold;
+
+    background:#d4af6a;
+
+    color:#07111c;
+}
+
+/* TITULO */
+
+.title{
+
+    color:#d4af6a;
+
+    font-size:34px;
+
+    font-weight:bold;
+
+    font-family:Georgia,serif;
+
+    margin-bottom:15px;
+}
+
+/* SUBTITULO */
+
+.subtitle{
+
+    color:#2C3E50;
+
+    font-size:18px;
+
+    line-height:1.6;
+
+    margin-bottom:35px;
+}
+
+/* BOTONES */
+
+.btn-custom{
+
+    display:block;
+
+    width:100%;
+
+    margin-top:15px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+/* BOTON INICIO */
+
+.btn-primary{
+
+    background:#d4af6a !important;
+
+    border-color:#d4af6a !important;
+
+    color:#07111c !important;
+}
+
+.btn-primary:hover{
+
+    background:#e3be77 !important;
+
+    border-color:#e3be77 !important;
+}
+
+/* BOTON BOLETA */
+
+.btn-success{
+
+    background:#2C3E50 !important;
+
+    border-color:#2C3E50 !important;
+}
+
+.btn-success:hover{
+
+    background:#3B536B !important;
+
+    border-color:#3B536B !important;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:600px){
+
+    .card-success{
+
+        padding:40px 25px;
+    }
+
+    .title{
+
+        font-size:28px;
+    }
+
+}

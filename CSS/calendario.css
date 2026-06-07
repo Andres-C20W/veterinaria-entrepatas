@@ -1,0 +1,275 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#D9F0F7;
+    color:#2C3E50;
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.contenedor{
+    max-width:1900px;
+    width:95%;
+    margin:40px auto;
+    padding:0 20px;
+    display:grid;
+    grid-template-columns:3fr 1fr;
+    gap:50px;
+}
+
+/* TARJETA CALENDARIO */
+
+.calendario{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,.08);
+
+    border:1px solid rgba(212,175,106,.25);
+}
+
+/* TARJETA PANEL */
+
+.panel{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,.08);
+
+    border:1px solid rgba(212,175,106,.25);
+}
+
+/* TITULO */
+
+.calendario h1{
+
+    font-size:42px;
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+    font-family:Georgia, serif;
+
+    color:#d4af6a;
+}
+
+/* DIAS DE LA SEMANA */
+
+.dias{
+
+    display:grid;
+
+    grid-template-columns:repeat(7,1fr);
+
+    gap:10px;
+}
+
+.dias > div:nth-child(-n+7){
+
+    text-align:center;
+
+    font-weight:bold;
+
+    color:#d4af6a;
+
+    padding:10px;
+}
+
+/* DIAS DEL CALENDARIO */
+
+.dia{
+
+    padding:22px;
+    font-size:18px;
+
+    text-align:center;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    background:#F4F7F8;
+
+    color:#2C3E50;
+
+    border:1px solid #D8E2E7;
+
+    transition:.3s;
+}
+
+.dia:hover{
+
+    transform:translateY(-3px);
+
+    background:#EAF6FB;
+}
+
+/* NO DISPONIBLE */
+
+.no-disponible{
+
+    background:#FDEAEA !important;
+
+    color:#C0392B !important;
+
+    border:1px solid #F5B7B1;
+}
+
+/* SELECCIONADO */
+
+.seleccionado{
+
+    background:#d4af6a !important;
+
+    color:#07111c !important;
+
+    font-weight:bold;
+}
+
+/* PANEL */
+
+.panel h2{
+
+    font-size:28px;
+
+    color:#d4af6a;
+
+    margin-bottom:20px;
+}
+
+.doctor{
+
+    background:#F4F7F8;
+
+    color:#2C3E50;
+
+    border:1px solid #D8E2E7;
+
+    padding:18px;
+    
+    font-size:18px;
+
+    border-radius:10px;
+
+    margin-bottom:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.doctor:hover{
+
+    background:#EAF6FB;
+}
+
+.doctor.seleccionado{
+
+    background:#d4af6a !important;
+
+    color:#07111c !important;
+
+    font-weight:bold;
+}
+
+/* INFORMACION */
+
+#info{
+
+    margin-top:25px;
+
+    padding-top:20px;
+
+    border-top:1px solid rgba(212,175,106,.25);
+
+    color:#2C3E50;
+}
+
+/* HORARIOS */
+
+.hora{
+
+    margin-top:10px;
+
+    background:#F4F7F8;
+
+    color:#2C3E50;
+
+    border:1px solid #D8E2E7;
+
+    padding:15px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-size: 17px;
+}
+
+.hora:hover{
+
+    background:#EAF6FB;
+}
+
+/* BOTON */
+
+.btn-continuar{
+
+    width:100%;
+
+    margin-top:30px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#d4af6a;
+
+    color:#07111c;
+
+    font-weight:bold;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.btn-continuar:hover{
+
+    background:#e3be77;
+
+    transform:translateY(-2px);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px){
+
+    .contenedor{
+
+        grid-template-columns:1fr;
+    }
+
+}

@@ -1,0 +1,143 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px;
+
+    background:#D9F0F7;
+
+    color:#2C3E50;
+
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* TARJETA PRINCIPAL */
+
+.resumen{
+
+    width:100%;
+    max-width:900px;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    border:1px solid rgba(212,175,106,.25);
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,.08);
+}
+
+/* TITULO */
+
+.resumen h1{
+
+    text-align:center;
+
+    color:#d4af6a;
+
+    font-family:Georgia,serif;
+
+    margin-bottom:35px;
+}
+
+/* DATOS */
+
+.dato{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px;
+
+    margin-bottom:15px;
+
+    border-radius:12px;
+
+    background:#F4F7F8;
+
+    border:1px solid #D8E2E7;
+}
+
+/* MASCOTA */
+
+.resumen > strong{
+
+    color:#d4af6a;
+}
+
+.resumen > strong + *{
+
+    color:#2C3E50;
+}
+
+/* TEXTO */
+
+.dato strong{
+
+    color:#d4af6a;
+}
+
+/* BOTON */
+
+.btn{
+
+    width:100%;
+
+    margin-top:30px;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#d4af6a;
+
+    color:#07111c;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.btn:hover{
+
+    background:#e3be77;
+
+    transform:translateY(-2px);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .dato{
+
+        flex-direction:column;
+
+        gap:8px;
+
+        text-align:center;
+    }
+
+}

@@ -1,0 +1,197 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#D9F0F7;
+    color:#2C3E50;
+}
+
+/* CONTENEDOR GENERAL */
+
+main{
+    max-width:1500px;
+    margin:auto;
+}
+
+/* HERO */
+
+.hero{
+    position:relative;
+    height:500px;
+    overflow:hidden;
+}
+
+.hero::before{
+    content:"";
+
+    position:absolute;
+    inset:0;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(255,255,255,.95) 0%,
+        rgba(255,255,255,.75) 35%,
+        rgba(255,255,255,.20) 65%,
+        rgba(255,255,255,0) 100%
+    );
+
+    z-index:1;
+}
+
+.hero img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.hero::after{
+
+    content:
+    "Cuidado y bienestar\a para quienes amas";
+
+    white-space:pre-line;
+
+    position:absolute;
+    left:80px;
+    top:120px;
+
+    z-index:2;
+
+    font-size:60px;
+    font-family:Georgia, serif;
+    font-weight:bold;
+
+    color:#2C3E50;
+
+    line-height:1.2;
+}
+
+/* TITULO */
+
+.seccion-titulo{
+
+    text-align:center;
+
+    margin:50px 0;
+
+    color:#2C3E50;
+
+    font-size:50px;
+    font-family:Georgia, serif;
+
+    position:relative;
+}
+
+.seccion-titulo::after{
+
+    content:"";
+
+    width:120px;
+    height:4px;
+
+    background:#d4af6a;
+
+    position:absolute;
+
+    bottom:-15px;
+    left:50%;
+
+    transform:translateX(-50%);
+}
+
+/* CARDS */
+
+.card-grid{
+
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    flex-wrap:wrap;
+
+    margin-top:70px;
+    margin-bottom:70px;
+}
+
+.card{
+
+    width:380px;
+
+    background:white;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    border-top:4px solid #d4af6a;
+
+    box-shadow:
+    0 6px 18px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 12px 25px rgba(0,0,0,.15);
+}
+
+.card img{
+
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card p{
+
+    padding:20px;
+
+    color:#2C3E50;
+
+    font-size:18px;
+
+    line-height:1.6;
+}
+
+/* FOOTER */
+
+footer{
+
+    background:#07111c;
+
+    border-top:1px solid rgba(212,175,106,.2);
+
+    padding:40px;
+
+    text-align:center;
+}
+
+footer h3{
+
+    color:#d4af6a;
+
+    margin-bottom:15px;
+}
+
+footer a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin:0 15px;
+
+    transition:.3s;
+}
+
+footer a:hover{
+
+    color:#d4af6a;
+}
